@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Poultry Parkway</string>
+
+    <string name="app_title">POULTRY PARKWAY</string>
+    <string name="splash_tagline">FOUR LANES OF HARVEST TRAFFIC</string>
+    <string name="splash_loading">LOADING THE PARKWAY</string>
+    <string name="disclaimer">18+ VISUAL STYLE ONLY  ·  FICTIONAL FEED POINTS  ·  NO REAL MONEY</string>
+    <string name="disclaimer_short">18+ VISUAL STYLE ONLY</string>
+
+    <string name="menu_tagline">FOUR LANES. ONE HEN. ENDLESS HARVEST TRAFFIC.</string>
+    <string name="menu_hint">SHIELD CHARGES ONLY WHEN YOU CATCH</string>
+    <string name="cta_start">START RUN</string>
+    <string name="btn_rules">GAME RULES</string>
+    <string name="btn_stats">STATS</string>
+    <string name="btn_menu">MENU</string>
+    <string name="cta_again">RUN AGAIN</string>
+    <string name="btn_resume">RESUME</string>
+
+    <string name="btn_go_left">GO LEFT</string>
+    <string name="btn_go_right">GO RIGHT</string>
+    <string name="btn_shield">SHIELD</string>
+
+    <string name="game_hint">LANE BUTTONS SHIFT THE HEN  ·  SHIELD BLOCKS ONE HAZARD WAVE</string>
+    <string name="game_dispatch">DISPATCH IN %1$d</string>
+    <string name="game_wave">WAVE INCOMING</string>
+    <string name="game_head_bonus">HEAD BONUS +%1$d</string>
+    <string name="game_streak_lost">STREAK LOST</string>
+    <string name="game_pace">PACE UP</string>
+    <string name="game_score_caption">SCORE</string>
+    <string name="game_shield_caption">CHARGE %1$d%%</string>
+    <string name="game_multiplier">x%1$d</string>
+
+    <string name="over_road_closed">ROAD CLOSED</string>
+    <string name="over_out_of_feathers">OUT OF FEATHERS</string>
+    <string name="over_record">NEW ROUTE RECORD</string>
+    <string name="over_new_best">NEW BEST</string>
+
+    <string name="stat_best">BEST SCORE</string>
+    <string name="stat_crates_caught">CRATES CAUGHT</string>
+    <string name="stat_top_streak">TOP STREAK</string>
+    <string name="stat_runs">TOTAL RUNS</string>
+    <string name="stat_longest">LONGEST RUN</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_crates">CRATES</string>
+    <string name="stat_best_streak">BEST STREAK</string>
+    <string name="stat_distance">DISTANCE</string>
+    <string name="stat_feathers">FEATHERS</string>
+
+    <string name="stats_title">STATS</string>
+    <string name="stats_log">ROUTE LOG</string>
+    <string name="stats_empty">NO DELIVERIES LOGGED YET  ·  FINISH A RUN TO FILL THE BOARD</string>
+
+    <string name="rules_title">GAME RULES</string>
+    <string name="rules_legend">ROAD LEGEND</string>
+    <string name="rules_controls_title">CONTROLS</string>
+    <string name="rules_controls_body">LANE BUTTONS SHIFT THE HEN  ·  SHIELD BLOCKS ONE HAZARD WAVE  ·  THE SHIELD NEEDS HALF A CHARGE</string>
+    <string name="rules_options">ROUTE OPTIONS</string>
+
+    <string name="legend_supply_title">SUPPLY CRATE</string>
+    <string name="legend_supply_body">BRIGHT BAND ON TOP. CATCH IT FOR SCORE AND SHIELD CHARGE.</string>
+    <string name="legend_decoy_title">DECOY CRATE</string>
+    <string name="legend_decoy_body">CRACKED, NO BRIGHT BAND. BREAKS THE STREAK AND DRAINS THE SHIELD.</string>
+    <string name="legend_barrier_title">ROADWORK BARRIER</string>
+    <string name="legend_barrier_body">COSTS A FEATHER UNLESS THE SHIELD IS UP.</string>
+    <string name="legend_egg_title">LUCKY EGG</string>
+    <string name="legend_egg_body">SIXTY POINTS AND A SPARE FEATHER WHEN YOU HOLD NONE.</string>
+
+    <string name="pause_title">PARKED ON THE SHOULDER</string>
+    <string name="pause_hint_toggle">SHOW HINT</string>
+
+    <string name="opt_controls">CONTROLS</string>
+    <string name="opt_buttons">BUTTONS</string>
+    <string name="opt_side_touch">SIDE TOUCH</string>
+    <string name="opt_contrast">HIGH-CONTRAST DECOYS</string>
+    <string name="opt_hint">HINT BANNER</string>
+    <string name="opt_on">ON</string>
+    <string name="opt_off">OFF</string>
+
+    <string name="fmt_points">%1$d PTS</string>
+    <string name="fmt_metres">%1$d M</string>
+    <string name="fmt_number">%1$d</string>
+    <string name="fmt_run_row">RUN %1$d  ·  %2$d PTS  ·  %3$d CRATES  ·  %4$d M</string>
+
+    <string name="cd_hero_hen">Hen on the parkway</string>
+    <string name="cd_logo">Parkway road sign</string>
+    <string name="cd_pause">Pause the run</string>
+    <string name="cd_home">Return to the menu</string>
+    <string name="cd_hen">Your hen</string>
+    <string name="cd_supply">Supply crate</string>
+    <string name="cd_decoy">Decoy crate</string>
+    <string name="cd_barrier">Roadwork barrier</string>
+    <string name="cd_egg">Lucky egg</string>
+    <string name="cd_feathers">%1$d of %2$d feathers left</string>
+    <string name="cd_shield_meter">Shield charge %1$d percent</string>
+    <string name="cd_lane">Hen in lane %1$d of %2$d</string>
+</resources>
